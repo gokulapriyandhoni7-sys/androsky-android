@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Androsky</string>
+    <string name="accessibility_label">Androsky Hands-Free Control</string>
+    <string name="accessibility_description">Enables Androsky to perform user-authorized taps, swipes, text input, and automated WhatsApp/app actions without touching the screen.</string>
+</resources>

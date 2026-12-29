@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Androsky" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#030817</item>
+        <item name="android:navigationBarColor">#061844</item>
+        <item name="android:windowBackground">#030817</item>
+    </style>
+</resources>
